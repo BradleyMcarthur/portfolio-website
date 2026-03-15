@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Raising Hell",
+    "description": "Action game focused on third person combat and large boss fights.",
+    "tech": "Unity, C#",
+    "image": "media/images/raisinghell.png",
+    "itch": "https://spicemarket.itch.io/raising-hell"
+  },
+  {
+    "title": "That.. Day",
+    "description": "Serious game about trauma and grief.",
+    "tech": "Unity, C#",
+    "image": "media/images/thatday.png",
+    "itch": "https://dkyourname.itch.io/that-day"
+  },
+  {
+    "title": "Grounded Cloud",
+    "description": "platformer built for mobile platforms about a cloud trying to reach the sky.",
+    "tech": "Unity, C#",
+    "image": "media/images/groundedcloud.png",
+    "itch": "https://dkyourname.itch.io/the-grounded-cloud"
+  }
+]
